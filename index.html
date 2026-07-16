@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width">
+
+ <title>Acceso a base de datos</title>
+
+ <script src="dompurify/purify.min.js"></script>
+ <script type="module" src="libclienteweb/manejaErrores.js"></script>
+
+</head>
+
+<body">
+
+ <h1>Acceso a base de datos</h1>
+
+ <p><a href="agrega.html">Agregar</a></p>
+
+ <ul id="lista">
+  <li><progress max="100">Cargando&hellip;</progress></li>
+ </ul>
+
+ <script type="module">
+
+  import { descargaVista } from "./libclienteweb/descargaVista.js"
+
+  descargaVista("api/pasatiempo-vista-index.php")
+
+ </script>
+
+ </body>
+                                                <footer> Álvarez Gutierrez Monserrath <br>
+        Covarrubias Cortes Jaasiel Jafet <br>
+        García García Judith Viridiana <br>
+        Olivares Delgado Valeria <br>
+        Toledo Miranda Amalia Makory <br>
+        Peralta Najera Lesly Andrea <br>
+        Zugasti Mercado Oswaldo Javier </footer>
+
+</html>
